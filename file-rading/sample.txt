@@ -1,0 +1,4 @@
+Now I am writing a text using pythonNow I am append a sentence into the sample.txt fileNow I am append a sentence into the sample.txt file
+
+Now I am append a sentence into the sample.txt file
+Now I am append a sentence into the sample.txt file
